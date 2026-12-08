@@ -9,8 +9,9 @@ const store = {
 const track = document.getElementById('track');
 const dotsEl = document.getElementById('dots');
 const titleEl = document.getElementById('title');
-var slides = [];
-let current = 0;
+var slides = [];        // kõik DOM-is olevad (k.a lõputu karusselli koopiad)
+var real = [];          // päris tahvlid
+let current = 0;        // päris tahvli indeks
 
 /* ---------- Laadimine ---------- */
 async function init() {
@@ -24,6 +25,12 @@ async function init() {
     track.append(slide);
     dotsEl.append(document.createElement('i'));
   }
+  real = [...track.children];
+  if (real.length > 1) {                       // lõputu karussell: koopiad mõlemasse otsa
+    const head = real[real.length - 1].cloneNode(true), tail = real[0].cloneNode(true);
+    head.dataset.clone = tail.dataset.clone = '1';
+    track.prepend(head); track.append(tail);
+  }
   slides = [...track.children];
 
   void track.offsetHeight;            // paneb fondid laadima
@@ -31,14 +38,17 @@ async function init() {
   fitAll();
 
   const last = store.get('last', null);
-  const idx = Math.max(0, slides.findIndex(s => s.dataset.id === last));
-  track.scrollLeft = idx * track.clientWidth;
+  const idx = Math.max(0, real.findIndex(s => s.dataset.id === last));
   current = idx;
+  track.scrollLeft = domOf(idx) * track.clientWidth;
   render();
   showChrome(3500);
 }
 
 /* ---------- Kirja sobitamine ---------- */
+const looping = () => real.length > 1;
+function domOf(i) { return looping() ? i + 1 : i; }
+function realOf(d) { const n = real.length; return looping() ? ((d - 1) % n + n) % n : d; }
 function tahvelOf(slide) { return slide.querySelector('.tahvel'); }
 
 function fit(slide) {
@@ -57,9 +67,10 @@ function fit(slide) {
 function defaultScale(slide) { return Math.round(100 * (parseFloat(tahvelOf(slide).dataset.scale) || 1)); }
 function scaleOf(slide) { return store.get('scale.' + slide.dataset.id, defaultScale(slide)); }
 
-function applyScale(slide) {
-  const text = tahvelOf(slide).querySelector('.text');
-  text.style.fontSize = (slide._max * scaleOf(slide) / 100) + 'px';   // ≤ 100% → mahub alati ekraanile
+function applyScale(slide) {   // kehtib ka sama tahvli koopiale
+  for (const s of slides) if (s.dataset.id === slide.dataset.id && s._max) {
+    tahvelOf(s).querySelector('.text').style.fontSize = (s._max * scaleOf(s) / 100) + 'px';   // ≤ 100% → mahub alati
+  }
 }
 
 function fitAll() { slides.forEach(fit); }
@@ -67,7 +78,7 @@ function fitAll() { slides.forEach(fit); }
 let rt;
 addEventListener('resize', () => {
   clearTimeout(rt);
-  rt = setTimeout(() => { const i = current; fitAll(); track.scrollLeft = i * track.clientWidth; render(); }, 120);
+  rt = setTimeout(() => { const i = current; fitAll(); track.scrollLeft = domOf(i) * track.clientWidth; render(); }, 120);
 });
 
 /* ---------- Karusselli efekt ---------- */
@@ -82,10 +93,10 @@ function render() {
     c.style.opacity = 1 - 0.45 * a;
     c.style.borderRadius = (a * 36) + 'px';
   });
-  const i = Math.round(x / w);
+  const i = realOf(Math.max(0, Math.min(slides.length - 1, Math.round(x / w))));
   if (i !== current || !titleEl.textContent) {
-    current = Math.max(0, Math.min(slides.length - 1, i));
-    titleEl.textContent = tahvelOf(slides[current]).dataset.title || '';
+    current = i;
+    titleEl.textContent = tahvelOf(real[current]).dataset.title || '';
     [...dotsEl.children].forEach((d, k) => d.classList.toggle('on', k === current));
   }
 }
@@ -93,8 +104,20 @@ track.addEventListener('scroll', () => {
   if (!raf) raf = requestAnimationFrame(() => { raf = 0; render(); });
   showChrome(1800);
   clearTimeout(saveT);
-  saveT = setTimeout(() => store.set('last', slides[current].dataset.id), 300);
+  saveT = setTimeout(() => store.set('last', real[current].dataset.id), 300);
+  if (!('onscrollend' in window)) { clearTimeout(settleT); settleT = setTimeout(settle, 180); }
 }, { passive: true });
+
+/* Kui jõudsime koopiale, hüppame märkamatult päris tahvlile */
+let settleT;
+function settle() {
+  if (!looping()) return;
+  const w = track.clientWidth, d = Math.round(track.scrollLeft / w);
+  if (d === 0) track.scrollLeft = real.length * w;
+  else if (d === slides.length - 1) track.scrollLeft = w;
+  render();
+}
+track.addEventListener('scrollend', settle);
 
 /* ---------- Ülekate: puuduta, et näha ---------- */
 let chromeT;
@@ -116,7 +139,7 @@ const wakeIn = document.getElementById('wake');
 const wakeNote = document.getElementById('wakeNote');
 
 document.getElementById('gear').addEventListener('click', () => {
-  const s = slides[current];
+  const s = real[current];
   document.getElementById('sheetTitle').textContent = tahvelOf(s).dataset.title || '';
   scaleIn.value = scaleOf(s);
   scaleOut.textContent = scaleIn.value + '%';
@@ -127,13 +150,13 @@ document.getElementById('gear').addEventListener('click', () => {
 sheet.addEventListener('click', e => { if (e.target.hasAttribute('data-close')) { sheet.hidden = true; showChrome(1500); } });
 
 scaleIn.addEventListener('input', () => {
-  const s = slides[current];
+  const s = real[current];
   store.set('scale.' + s.dataset.id, +scaleIn.value);
   scaleOut.textContent = scaleIn.value + '%';
   applyScale(s);
 });
 document.getElementById('scaleReset').addEventListener('click', () => {
-  const s = slides[current];
+  const s = real[current];
   try { localStorage.removeItem('tahvlid.scale.' + s.dataset.id); } catch {}
   scaleIn.value = defaultScale(s);
   scaleOut.textContent = scaleIn.value + '%';
