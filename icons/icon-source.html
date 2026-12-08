@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- Ikooni lähtefail. PNG-d on tehtud sellest Chrome'iga (512×512). ?mask=1 → maskable variant -->
+<html><head><meta charset="utf-8"><style>
+@font-face { font-family: Sch; src: url("../fonts/scheherazade-new-arabic-400.woff2"); }
+@font-face { font-family: Heb; src: url("../fonts/noto-serif-hebrew-400.woff2"); }
+@font-face { font-family: Grk; src: url("../fonts/gentium-book-plus-greek-400.woff2"); }
+html, body { margin: 0; width: 512px; height: 512px; overflow: hidden; background: transparent; }
+svg { display: block; }
+.l { font-size: 150px; fill: #6a2a12; }
+.hi { fill: rgba(255,214,170,.55); }
+</style></head><body>
+<svg id="ico" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#3a2a1f"/><stop offset="1" stop-color="#1a120c"/></radialGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98b58"/><stop offset=".55" stop-color="#c06a3a"/><stop offset="1" stop-color="#9c4f28"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".5"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .35  0 0 0 0 .18  0 0 0 0 .08  0 0 0 .22 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect id="bgrect" width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g id="tab">
+    <path d="M118 150 Q116 118 150 116 L362 112 Q396 112 396 146 L400 362 Q400 396 366 398 L148 402 Q114 402 114 368 Z" fill="url(#clay)" filter="url(#shadow)"/>
+    <path d="M118 150 Q116 118 150 116 L362 112 Q396 112 396 146 L400 362 Q400 396 366 398 L148 402 Q114 402 114 368 Z" fill="#000" filter="url(#grain)"/>
+    <path d="M128 152 Q127 126 152 125 L360 121 Q386 121 387 147" fill="none" stroke="rgba(255,220,180,.45)" stroke-width="3"/>
+    <!-- kiilkirja jäljed allservas (akkadi keele auks) -->
+    <g opacity=".75" fill="#7a3518"><g transform="translate(146 362)"><path d="M0 -8 L0 8 L15 0 Z"/><path d="M12 0 H36" stroke="#7a3518" stroke-width="3"/></g><g transform="translate(200 360)"><path d="M-8 -14 L8 -14 L0 1 Z"/><path d="M0 -2 V18" stroke="#7a3518" stroke-width="3"/></g><g transform="translate(214 360)"><path d="M-8 -14 L8 -14 L0 1 Z"/><path d="M0 -2 V18" stroke="#7a3518" stroke-width="3"/></g><g transform="translate(232 362)"><path d="M14 -10 L14 10 L-2 0 Z"/></g><g transform="translate(262 362)"><path d="M0 -8 L0 8 L15 0 Z"/><path d="M12 0 H36" stroke="#7a3518" stroke-width="3"/></g><g transform="translate(318 360)"><path d="M-8 -14 L8 -14 L0 1 Z"/><path d="M0 -2 V18" stroke="#7a3518" stroke-width="3"/></g><g transform="translate(338 362)"><path d="M14 -10 L14 10 L-2 0 Z"/></g></g>
+    <!-- tähed: sisse vajutatud (hele serv all, tume täht) -->
+    <g text-anchor="middle">
+      <text class="l hi" x="340" y="315" style="font-family:Heb">א</text>
+      <text class="l" x="338" y="311" style="font-family:Heb">א</text>
+      <text class="l hi" x="258" y="320" style="font-family:Sch">أ</text>
+      <text class="l" x="256" y="316" style="font-family:Sch">أ</text>
+      <text class="l hi" x="176" y="300" style="font-family:Grk">α</text>
+      <text class="l" x="174" y="296" style="font-family:Grk">α</text>
+    </g>
+  </g>
+</svg>
+<script>
+if (location.search.includes('mask')) {
+  document.getElementById('bgrect').setAttribute('rx', 0);
+  document.getElementById('tab').setAttribute('transform', 'translate(256 256) scale(.78) translate(-256 -256)');
+}
+</script>
+</body></html>

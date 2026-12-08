@@ -1,0 +1,27 @@
+<style>
+.t-fatiha { --pad: 7.5vmin; color: #3a2412;
+  background: radial-gradient(ellipse at 50% 45%, #f6ecd2 0%, #efe0bd 60%, #e2cc9c 100%); }
+.t-fatiha .frame { position: absolute; inset: 2.6vmin; border: .3vmin solid #8a6a3a; border-radius: 1vmin; }
+.t-fatiha .frame::before { content: ""; position: absolute; inset: .9vmin; border: .12vmin solid #a8885a; border-radius: .5vmin; }
+.t-fatiha .corner { position: absolute; width: 5vmin; height: 5vmin; }
+.t-fatiha .corner svg { width: 100%; height: 100%; display: block; }
+.t-fatiha .tl { top: 1.4vmin; left: 1.4vmin; } .t-fatiha .tr { top: 1.4vmin; right: 1.4vmin; transform: scaleX(-1); }
+.t-fatiha .bl { bottom: 1.4vmin; left: 1.4vmin; transform: scaleY(-1); } .t-fatiha .br { bottom: 1.4vmin; right: 1.4vmin; transform: scale(-1,-1); }
+.t-fatiha .text { font-family: "Scheherazade New", serif; line-height: 1.95; text-align: justify; text-align-last: center; }
+.t-fatiha .ayah { display: inline-block; position: relative; width: .78em; height: .78em; vertical-align: -.05em; }
+.t-fatiha .ayah svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.t-fatiha .ayah b { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-weight: normal; font-size: .58em; line-height: 1; color: #6b4a22; padding-top: .12em; }
+</style>
+<div class="tahvel t-fatiha" data-title="Al-Fātiḥa · ٱلْفَاتِحَة" data-scale="1">
+  <div class="frame"></div>
+  <svg width="0" height="0" style="position:absolute"><defs>
+    <g id="fat-corner"><path d="M8 62 V22 Q8 8 22 8 H62" fill="none" stroke="#8a6a3a" stroke-width="3"/><circle cx="22" cy="22" r="6" fill="#8a6a3a"/><path d="M22 34 L34 22" stroke="#a8885a" stroke-width="2"/></g>
+    <g id="fat-ayah"><circle cx="50" cy="50" r="44" fill="#f3e6c6" stroke="#8a6a3a" stroke-width="5"/><circle cx="50" cy="50" r="36" fill="none" stroke="#a8885a" stroke-width="2.5"/></g>
+  </defs></svg>
+  <div class="corner tl"><svg viewBox="0 0 70 70"><use href="#fat-corner"/></svg></div>
+  <div class="corner tr"><svg viewBox="0 0 70 70"><use href="#fat-corner"/></svg></div>
+  <div class="corner bl"><svg viewBox="0 0 70 70"><use href="#fat-corner"/></svg></div>
+  <div class="corner br"><svg viewBox="0 0 70 70"><use href="#fat-corner"/></svg></div>
+  <div class="box"><div class="text" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ <span class="nw">ٱلرَّحِيمِ&nbsp;<span class="ayah"><svg viewBox="0 0 100 100"><use href="#fat-ayah"/></svg><b>١</b></span></span> ٱلْحَمْدُ لِلَّهِ رَبِّ <span class="nw">ٱلْعَٰلَمِينَ&nbsp;<span class="ayah"><svg viewBox="0 0 100 100"><use href="#fat-ayah"/></svg><b>٢</b></span></span> ٱلرَّحْمَٰنِ <span class="nw">ٱلرَّحِيمِ&nbsp;<span class="ayah"><svg viewBox="0 0 100 100"><use href="#fat-ayah"/></svg><b>٣</b></span></span> مَٰلِكِ يَوْمِ <span class="nw">ٱلدِّينِ&nbsp;<span class="ayah"><svg viewBox="0 0 100 100"><use href="#fat-ayah"/></svg><b>٤</b></span></span> إِيَّاكَ نَعْبُدُ وَإِيَّاكَ <span class="nw">نَسْتَعِينُ&nbsp;<span class="ayah"><svg viewBox="0 0 100 100"><use href="#fat-ayah"/></svg><b>٥</b></span></span> ٱهْدِنَا ٱلصِّرَٰطَ <span class="nw">ٱلْمُسْتَقِيمَ&nbsp;<span class="ayah"><svg viewBox="0 0 100 100"><use href="#fat-ayah"/></svg><b>٦</b></span></span> صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا <span class="nw">ٱلضَّآلِّينَ&nbsp;<span class="ayah"><svg viewBox="0 0 100 100"><use href="#fat-ayah"/></svg><b>٧</b></span></span></div></div>
+</div>
