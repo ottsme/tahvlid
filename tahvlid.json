@@ -2,6 +2,7 @@
   "tahvlid": [
     { "id": "fatiha",  "fail": "tahvlid/fatiha.html",  "fondid": ["fonts/scheherazade-new-arabic-400.woff2"] },
     { "id": "shema",   "fail": "tahvlid/shema.html",   "fondid": ["fonts/noto-serif-hebrew-400.woff2"] },
-    { "id": "shahada", "fail": "tahvlid/shahada.html", "fondid": ["fonts/scheherazade-new-arabic-400.woff2"] }
+    { "id": "shahada", "fail": "tahvlid/shahada.html", "fondid": ["fonts/scheherazade-new-arabic-400.woff2"] },
+    { "id": "vapensiero", "fail": "tahvlid/vapensiero.html", "fondid": ["fonts/bodoni-moda-latin-500.woff2", "fonts/bodoni-moda-latin-400-italic.woff2"] }
   ]
 }

@@ -27,5 +27,5 @@ Telefon näitab alati vahemälus olevat versiooni ja uuendab taustal – uus sis
 Kui muudad `app.js`/`app.css`/`sw.js`, tõsta `sw.js` failis `CACHE` versiooni (`tahvlid-v2` jne).
 
 ## Fondid
-Scheherazade New (SIL), Noto Serif Hebrew (Google), Gentium Book Plus (SIL) – kõik SIL Open Font License 1.1.
+Scheherazade New (SIL), Noto Serif Hebrew (Google), Gentium Book Plus (SIL), Bodoni Moda (indestructible type*) – kõik SIL Open Font License 1.1.
 Ikooni lähtefail: `icons/icon-source.html`.

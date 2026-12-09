@@ -1,7 +1,7 @@
 // Tahvlid — service worker
 // Strateegia: näita kohe vahemälust, uuenda taustal (stale-while-revalidate).
 // Uus sisu ilmub seega järgmisel avamisel, kui telefon on vahepeal võrgus olnud.
-const CACHE = 'tahvlid-v2';
+const CACHE = 'tahvlid-v3';
 const CORE = [
   './', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'tahvlid.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'

@@ -1,0 +1,55 @@
+<style>
+/* Va, pensiero — Babüloni Ištari värava glasuuritud tellised ja rosetid, sees vana librettopaber.
+   Font: Bodoni Moda — Giambattista Bodoni töötas Parmas, Verdi kodukandis. */
+.t-vapensiero { --pad: 10.5vmin; color: #2b2033; background: #0b1f45; }
+.t-vapensiero .band { position: absolute; inset: 3vmin; border-radius: 1.2vmin; border: .25vmin solid #d8b25a;
+  background-color: #1d4a99;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg transform='translate(20 20) scale(1.15)'%3E%3Ccircle r='12.5' fill='%23f3e9cf'/%3E%3Cg fill='%23f7f1e0' stroke='%23c99a3a' stroke-width='1'%3E%3Cellipse rx='3.2' ry='7' cy='-6.5'/%3E%3Cellipse rx='3.2' ry='7' cy='-6.5' transform='rotate(45)'/%3E%3Cellipse rx='3.2' ry='7' cy='-6.5' transform='rotate(90)'/%3E%3Cellipse rx='3.2' ry='7' cy='-6.5' transform='rotate(135)'/%3E%3Cellipse rx='3.2' ry='7' cy='-6.5' transform='rotate(180)'/%3E%3Cellipse rx='3.2' ry='7' cy='-6.5' transform='rotate(225)'/%3E%3Cellipse rx='3.2' ry='7' cy='-6.5' transform='rotate(270)'/%3E%3Cellipse rx='3.2' ry='7' cy='-6.5' transform='rotate(315)'/%3E%3C/g%3E%3Ccircle r='3.6' fill='%23e0a92e'/%3E%3Ccircle r='12.5' fill='none' stroke='%23e0a92e' stroke-width='1.4'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 32'%3E%3Crect x='24' y='0' width='24' height='8' fill='%23285bb0'/%3E%3Crect x='12' y='8' width='24' height='8' fill='%23173f88'/%3E%3Crect x='0' y='16' width='24' height='8' fill='%232a62b8'/%3E%3Crect x='36' y='24' width='12' height='8' fill='%23163c82'/%3E%3Cg stroke='%230e2a5e' stroke-width='1.2'%3E%3Cpath d='M0 0H48M0 8H48M0 16H48M0 24H48M0 32H48'/%3E%3Cpath d='M0 0V8M24 0V8M12 8V16M36 8V16M0 16V24M24 16V24M12 24V32M36 24V32'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 5vmin 5vmin, 4.8vmin 3.2vmin; background-position: 0 0, center; background-repeat: round, repeat; }
+.t-vapensiero .field { position: absolute; inset: 8vmin; border-radius: .8vmin; border: .2vmin solid #a8802e;
+  background: radial-gradient(ellipse at 50% 42%, #f8f1df 0%, #f1e5c8 62%, #e4d1a6 100%);
+  box-shadow: 0 0 0 .8vmin #e0bb63, 0 0 0 1.05vmin #8a6420; }
+.t-vapensiero .text { width: max-content; font-family: "Bodoni Moda", serif; font-weight: 500; line-height: 1.62; text-align: left; }
+.t-vapensiero .s { margin: 0 0 1em; }
+.t-vapensiero .v { white-space: nowrap; }
+.t-vapensiero .v.i { padding-left: 1.2em; }          /* iga salmi lõpuvärss sisse, nagu librettos */
+.t-vapensiero .s:first-child .v:first-child::first-letter { font-size: 1.6em; line-height: 0; color: #1d4a99; }
+.t-vapensiero .cap { margin-top: .4em; text-align: center; font-style: italic; font-weight: 400; font-size: .62em; color: #7a5a2a; letter-spacing: .02em; }
+@media (orientation: landscape) {   /* külili: kaks veergu */
+  .t-vapensiero .text { display: grid; grid-template-columns: auto auto; column-gap: 2.2em; }
+  .t-vapensiero .cap { grid-column: 1 / -1; }
+}
+</style>
+<div class="tahvel t-vapensiero" data-title="Va, pensiero · Nabucco" data-scale="1">
+  <div class="band"></div>
+  <div class="field"></div>
+  <div class="box"><div class="text" lang="it">
+    <div class="s">
+      <div class="v">Va, pensiero, sull’ali dorate;</div>
+      <div class="v">va, ti posa sui clivi, sui colli,</div>
+      <div class="v">ove olezzano tepide e molli</div>
+      <div class="v i">l’aure dolci del suolo natal!</div>
+    </div>
+    <div class="s">
+      <div class="v">Del Giordano le rive saluta,</div>
+      <div class="v">di Sïonne le torri atterrate…</div>
+      <div class="v">Oh mia patria sì bella e perduta!</div>
+      <div class="v i">O membranza sì cara e fatal!</div>
+    </div>
+    <div class="s">
+      <div class="v">Arpa d’or dei fatidici vati,</div>
+      <div class="v">perché muta dal salice pendi?</div>
+      <div class="v">Le memorie nel petto raccendi,</div>
+      <div class="v i">ci favella del tempo che fu!</div>
+    </div>
+    <div class="s">
+      <div class="v">O simile di Sòlima ai fati</div>
+      <div class="v">traggi un suono di crudo lamento,</div>
+      <div class="v">o t’ispiri il Signore un concento</div>
+      <div class="v i">che ne infonda al patire virtù!</div>
+    </div>
+    <div class="cap">Nabucco, III vaatus · G. Verdi – T. Solera, 1842</div>
+  </div></div>
+</div>
