@@ -6,6 +6,7 @@
 @font-face { font-family: "Gentium Book Plus"; src: url("fonts/gentium-book-plus-greek-400.woff2") format("woff2"); font-display: block; }
 
 /* ---------- Alus ---------- */
+:root { color-scheme: only light; }   /* brauseri sundtume režiim ei tohi kujundust ümber pöörata */
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; background: #14100c; overflow: hidden;
   -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }
