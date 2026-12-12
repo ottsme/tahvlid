@@ -1,0 +1,38 @@
+<style>
+/* Nel mezzo — selva oscura: tume metsaroheline vööt loorberilehtedega (Dante pärg),
+   sees käsikirja-pärgament, kullatud initsiaal nagu Trecento Commedia-koodeksites. */
+.t-dante { --pad: 11vmin; color: #2a1d14; background: #0a140d; }
+.t-dante .band { position: absolute; inset: 2.6vmin; border-radius: 1.2vmin; border: .25vmin solid #b89a4e;
+  background-color: #13251a;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23b89a4e' stroke-width='1' opacity='.75'%3E%3Cpath d='M2 38 Q20 22 38 2'/%3E%3C/g%3E%3Cg fill='%23c9ab5c' opacity='.8'%3E%3Cellipse cx='10' cy='26' rx='2.2' ry='6' transform='rotate(-10 10 26)'/%3E%3Cellipse cx='16' cy='33' rx='2.2' ry='6' transform='rotate(80 16 33)'/%3E%3Cellipse cx='20' cy='16' rx='2.2' ry='6' transform='rotate(-5 20 16)'/%3E%3Cellipse cx='27' cy='22' rx='2.2' ry='6' transform='rotate(85 27 22)'/%3E%3Cellipse cx='29' cy='7' rx='2.2' ry='6' transform='rotate(0 29 7)'/%3E%3Cellipse cx='35' cy='12' rx='2.2' ry='6' transform='rotate(90 35 12)'/%3E%3C/g%3E%3Ccircle cx='5' cy='5' r='1.6' fill='%237a2a1e' opacity='.8'/%3E%3C/svg%3E");
+  background-size: 7vmin 7vmin; background-position: center; }
+.t-dante .field { position: absolute; inset: 7.4vmin; border-radius: .8vmin; border: .2vmin solid #8a6a2e;
+  background: radial-gradient(ellipse at 50% 42%, #f7efdc 0%, #efe2c3 62%, #e2cfa2 100%);
+  box-shadow: 0 0 0 .8vmin #b89a4e, 0 0 0 1.05vmin #5c4418; }
+.t-dante .box { left: 9.2vmin; right: 9.2vmin; }
+.t-dante .text { width: max-content; font-family: "EB Garamond", serif; font-weight: 500; line-height: 1.5; text-align: left; }
+.t-dante .v { white-space: nowrap; }
+.t-dante .h1, .t-dante .h2 { display: block; }               /* püsti: värss tsesuuri kohalt kaheks */
+.t-dante .h2 { text-align: right; }
+.t-dante .v + .v { margin-top: .6em; }
+.t-dante .init { display: inline-block; width: 1.25em; height: 1.25em; margin-right: .08em; vertical-align: -.18em;
+  font-size: 1.3em; line-height: 1.25em; text-align: center; color: #1f3d8a;
+  background: linear-gradient(135deg, #f3d77a, #c99a32 55%, #e8c65e); border: .03em solid #7a2a1e; border-radius: .06em;
+  box-shadow: inset 0 0 0 .05em rgba(255,255,255,.35); }
+.t-dante .cap { margin-top: .8em; text-align: center; font-style: italic; font-weight: 400; font-size: .52em; color: #7a5a2a; }
+@media (orientation: landscape) {                            /* külili: terved värsid */
+  .t-dante .h1, .t-dante .h2 { display: inline; }
+  .t-dante .h2 { text-align: left; }
+  .t-dante .v + .v { margin-top: 0; }
+}
+</style>
+<div class="tahvel t-dante" data-title="Inferno I, 1–3 · Dante" data-scale="1">
+  <div class="band"></div>
+  <div class="field"></div>
+  <div class="box"><div class="text" lang="it">
+    <div class="v"><span class="h1"><span class="init">N</span>el mezzo del cammin</span> <span class="h2">di nostra vita</span></div>
+    <div class="v"><span class="h1">mi ritrovai</span> <span class="h2">per una selva oscura,</span></div>
+    <div class="v"><span class="h1">ché la diritta via</span> <span class="h2">era smarrita.</span></div>
+    <div class="cap">Inferno, canto I, 1–3 · Dante Alighieri</div>
+  </div></div>
+</div>
