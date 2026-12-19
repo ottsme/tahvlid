@@ -1,0 +1,40 @@
+<style>
+/* Valesõbrad — punafiguuriline vaas: terrakota vööt musta meandriga, must väli, savivärvi kiri.
+   Roheline = = (päris sõber), punane ≠ (valesõber). */
+.t-ff { --pad: 10vmin; color: #e9b47e; background: #120d09; }
+.t-ff .band { position: absolute; inset: 2.6vmin; border-radius: 1vmin; border: .25vmin solid #17110c;
+  background-color: #cf7d43; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M0 17H17V3H5V13H13V7H9V10' fill='none' stroke='%2317110c' stroke-width='1.7' stroke-linecap='square'/%3E%3C/svg%3E");
+  background-size: 4.2vmin 4.2vmin; background-position: 0 0; background-repeat: round; }
+.t-ff .field { position: absolute; inset: 7.2vmin; border-radius: .6vmin; border: .2vmin solid #cf7d43;
+  background: radial-gradient(ellipse at 50% 40%, #2a1d14 0%, #1c140e 65%, #140e0a 100%);
+  box-shadow: 0 0 0 .8vmin #cf7d43, 0 0 0 1vmin #17110c; }
+.t-ff .box { left: 9vmin; right: 9vmin; }
+.t-ff .text { width: max-content; font-family: "Gentium Book Plus", serif; line-height: 1.15; }
+.t-ff .ttl { text-align: center; font-size: .62em; letter-spacing: .12em; color: #cf7d43; margin-bottom: .6em; }
+.t-ff .list { display: grid; grid-template-columns: 2.8em 2.3em auto; column-gap: .6em; }
+.t-ff .r { display: contents; }
+.t-ff .cols { display: flex; flex-direction: column; }
+.t-ff .list + .list .r:first-child > div { border-top: .03em solid rgba(207,125,67,.28); }
+.t-ff .r > div { padding: .45em 0; border-top: .03em solid rgba(207,125,67,.28); }
+.t-ff .r:first-child > div { border-top: 0; }
+.t-ff .g { font-size: 1.55em; line-height: 1; color: #f2c58f; white-space: nowrap; align-self: center; }
+.t-ff .s { font-size: 1.05em; font-style: italic; color: #fff2e0; white-space: nowrap; align-self: center; }
+.t-ff .f { font-size: .82em; white-space: nowrap; align-self: center; }
+.t-ff .f small { font-size: .7em; color: #a8825e; }
+.t-ff .h { font-size: .78em; color: #b8926c; font-style: italic; margin-top: .15em; white-space: normal; max-width: 10.5em; }
+.t-ff i.no { font-style: normal; color: #e0603a; font-weight: bold; }
+.t-ff i.ok { font-style: normal; color: #8fc27a; font-weight: bold; }
+@media (orientation: landscape) {
+  .t-ff .cols { flex-direction: row; gap: 1.6em; }
+  .t-ff .list + .list .r:first-child > div { border-top: 0; }
+  .t-ff .h { max-width: none; white-space: nowrap; }
+}
+</style>
+<div class="tahvel t-ff" data-title="False friends · ψευδόφιλοι" data-scale="1">
+  <div class="band"></div>
+  <div class="field"></div>
+  <div class="box"><div class="text">
+    <div class="ttl">FALSE FRIENDS</div>
+    <div class="cols"><div class="list"><div class="r"><div class="g" lang="el">γ</div><div class="s">g</div><div class="f"><i class="no">≠</i> y <small>lat</small> · у <small>rus</small><div class="h">loop hangs below the line, like g</div></div></div><div class="r"><div class="g" lang="el">Υ υ</div><div class="s">u / y</div><div class="f"><i class="no">≠</i> Y <small>lat</small><div class="h">round bottom, like a cup</div></div></div><div class="r"><div class="g" lang="el">δ</div><div class="s">d</div><div class="f"><i class="no">≠</i> б <small>rus b</small><div class="h">Δ = Д</div></div></div><div class="r"><div class="g" lang="el">ζ</div><div class="s">z</div><div class="f"><i class="ok">=</i> з <small>rus</small><div class="h">a z with a tail</div></div></div><div class="r"><div class="g" lang="el">Ξ ξ</div><div class="s">ks</div><div class="f"><i class="no">≠</i> ζ<div class="h">three bars · ζ with an extra wiggle</div></div></div></div><div class="list"><div class="r"><div class="g" lang="el">Η η</div><div class="s">ē</div><div class="f"><i class="no">≠</i> H <small>lat h</small> · Н <small>rus n</small><div class="h">η = n with a long leg, read long e</div></div></div><div class="r"><div class="g" lang="el">ν</div><div class="s">n</div><div class="f"><i class="no">≠</i> v <small>lat</small><div class="h">pointed = nu, round = upsilon</div></div></div><div class="r"><div class="g" lang="el">Χ χ</div><div class="s">kh</div><div class="f"><i class="ok">=</i> Х <small>rus</small> · <i class="no">≠</i> x <small>lat</small><div class="h">as in хлеб</div></div></div><div class="r"><div class="g" lang="el">Ψ ψ</div><div class="s">ps</div><div class="f"><i class="no">≠</i> Φ <small>ph</small><div class="h">trident · ψυχή</div></div></div><div class="r"><div class="g" lang="el">Ω ω</div><div class="s">ō</div><div class="f"><i class="no">≠</i> w <small>lat</small> · ш <small>rus</small><div class="h">ὦ μέγα, the big o</div></div></div></div></div>
+  </div></div>
+</div>

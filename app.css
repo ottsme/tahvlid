@@ -8,6 +8,7 @@
 @font-face { font-family: "Gentium Book Plus"; src: url("fonts/gentium-book-plus-greek-400.woff2") format("woff2"); font-display: block; unicode-range: U+0370-03FF; }
 @font-face { font-family: "Gentium Book Plus"; src: url("fonts/gentium-book-plus-greek-ext-400.woff2") format("woff2"); font-display: block; unicode-range: U+1F00-1FFF; }
 @font-face { font-family: "Gentium Book Plus"; src: url("fonts/gentium-book-plus-latin-400.woff2") format("woff2"); font-display: block; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Gentium Book Plus"; src: url("fonts/gentium-book-plus-cyrillic-400.woff2") format("woff2"); font-display: block; unicode-range: U+0400-04FF; }
 @font-face { font-family: "Gentium Book Plus"; src: url("fonts/gentium-book-plus-latin-ext-400.woff2") format("woff2"); font-display: block; unicode-range: U+0100-024F; }
 
 /* ---------- Alus ---------- */
