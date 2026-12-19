@@ -1,0 +1,43 @@
+<style>
+/* Kreeka tähestik — mustafiguuriline vaas: must vööt terrakota meandriga, savivärvi väli.
+   Täishäälikud punakad, viimane veerg: heebrea/foiniikia eellane. */
+.t-greek { --pad: 10vmin; color: #1c140e; background: #120d09; }
+.t-greek .band { position: absolute; inset: 2.6vmin; border-radius: 1vmin; border: .25vmin solid #d9874a;
+  background-color: #17110c; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M0 17H17V3H5V13H13V7H9V10' fill='none' stroke='%23d9874a' stroke-width='1.7' stroke-linecap='square'/%3E%3C/svg%3E");
+  background-size: 4.2vmin 4.2vmin; background-position: 0 0; background-repeat: round; }
+.t-greek .field { position: absolute; inset: 7.2vmin; border-radius: .6vmin; border: .2vmin solid #7a3d18;
+  background: radial-gradient(ellipse at 50% 42%, #f2dcb8 0%, #e9c99c 65%, #dcb47f 100%);
+  box-shadow: 0 0 0 .8vmin #17110c, 0 0 0 1vmin #d9874a; }
+.t-greek .box { left: 8.8vmin; right: 8.8vmin; }
+.t-greek .text { width: max-content; font-family: "Gentium Book Plus", serif; line-height: 1.2; }
+.t-greek .cols { display: flex; flex-direction: column; }
+.t-greek table { border-collapse: collapse; }
+.t-greek th { font-weight: normal; font-size: .55em; color: #7a3d18; padding: 0 .5em .35em; text-align: left; }
+.t-greek th:last-child { font-family: "Noto Serif Hebrew", serif; text-align: center; }
+.t-greek td { padding: .06em .45em; white-space: nowrap; border-top: .03em solid rgba(122,61,24,.22); }
+.t-greek tr:first-child td { border-top: 0; }
+.t-greek .U { font-size: 1.15em; padding-right: .15em; text-align: center; }
+.t-greek .l { font-size: 1.15em; padding-left: .15em; min-width: 1.6em; }
+.t-greek .gn { color: #3a2a1d; }
+.t-greek .en, .t-greek .tr { font-size: .82em; color: #5a4230; }
+.t-greek .tr { font-style: italic; }
+.t-greek .he { font-family: "Noto Serif Hebrew", serif; text-align: center; color: #8a6a50; font-size: .9em; }
+.t-greek .vow .U, .t-greek .vow .l { color: #a33a14; }
+.t-greek .cols table + table thead { display: none; }
+.t-greek .cols table + table tr:first-child td { border-top: .03em solid rgba(122,61,24,.22); }
+.t-greek .cap { margin-top: .7em; text-align: center; font-size: .5em; color: #7a3d18; }
+.t-greek .cap b { color: #a33a14; font-weight: normal; }
+@media (orientation: landscape) {
+  .t-greek .cols { flex-direction: row; gap: 2.2em; }
+  .t-greek .cols table + table thead { display: table-header-group; }
+  .t-greek .cols table + table tr:first-child td { border-top: 0; }
+}
+</style>
+<div class="tahvel t-greek" data-title="Greek alphabet · ἀλφάβητος" data-scale="1">
+  <div class="band"></div>
+  <div class="field"></div>
+  <div class="box"><div class="text">
+    <div class="cols"><table><thead><tr><th colspan="2"></th><th>ὄνομα</th><th>name</th><th>tr.</th><th>עב׳</th></tr></thead><tbody><tr class="vow"><td class="U">Α</td><td class="l">α</td><td class="gn" lang="grc">ἄλφα</td><td class="en">alpha</td><td class="tr">a</td><td class="he" lang="he">א</td></tr><tr><td class="U">Β</td><td class="l">β</td><td class="gn" lang="grc">βῆτα</td><td class="en">beta</td><td class="tr">b</td><td class="he" lang="he">ב</td></tr><tr><td class="U">Γ</td><td class="l">γ</td><td class="gn" lang="grc">γάμμα</td><td class="en">gamma</td><td class="tr">g</td><td class="he" lang="he">ג</td></tr><tr><td class="U">Δ</td><td class="l">δ</td><td class="gn" lang="grc">δέλτα</td><td class="en">delta</td><td class="tr">d</td><td class="he" lang="he">ד</td></tr><tr class="vow"><td class="U">Ε</td><td class="l">ε</td><td class="gn" lang="grc">ἒ ψιλόν</td><td class="en">epsilon</td><td class="tr">e</td><td class="he" lang="he">ה</td></tr><tr><td class="U">Ζ</td><td class="l">ζ</td><td class="gn" lang="grc">ζῆτα</td><td class="en">zeta</td><td class="tr">z</td><td class="he" lang="he">ז</td></tr><tr class="vow"><td class="U">Η</td><td class="l">η</td><td class="gn" lang="grc">ἦτα</td><td class="en">eta</td><td class="tr">ē</td><td class="he" lang="he">ח</td></tr><tr><td class="U">Θ</td><td class="l">θ</td><td class="gn" lang="grc">θῆτα</td><td class="en">theta</td><td class="tr">th</td><td class="he" lang="he">ט</td></tr><tr class="vow"><td class="U">Ι</td><td class="l">ι</td><td class="gn" lang="grc">ἰῶτα</td><td class="en">iota</td><td class="tr">i</td><td class="he" lang="he">י</td></tr><tr><td class="U">Κ</td><td class="l">κ</td><td class="gn" lang="grc">κάππα</td><td class="en">kappa</td><td class="tr">k</td><td class="he" lang="he">כ</td></tr><tr><td class="U">Λ</td><td class="l">λ</td><td class="gn" lang="grc">λάμβδα</td><td class="en">lambda</td><td class="tr">l</td><td class="he" lang="he">ל</td></tr><tr><td class="U">Μ</td><td class="l">μ</td><td class="gn" lang="grc">μῦ</td><td class="en">mu</td><td class="tr">m</td><td class="he" lang="he">מ</td></tr></tbody></table><table><thead><tr><th colspan="2"></th><th>ὄνομα</th><th>name</th><th>tr.</th><th>עב׳</th></tr></thead><tbody><tr><td class="U">Ν</td><td class="l">ν</td><td class="gn" lang="grc">νῦ</td><td class="en">nu</td><td class="tr">n</td><td class="he" lang="he">נ</td></tr><tr><td class="U">Ξ</td><td class="l">ξ</td><td class="gn" lang="grc">ξῖ</td><td class="en">xi</td><td class="tr">x</td><td class="he" lang="he">ס</td></tr><tr class="vow"><td class="U">Ο</td><td class="l">ο</td><td class="gn" lang="grc">ὂ μικρόν</td><td class="en">omicron</td><td class="tr">o</td><td class="he" lang="he">ע</td></tr><tr><td class="U">Π</td><td class="l">π</td><td class="gn" lang="grc">πῖ</td><td class="en">pi</td><td class="tr">p</td><td class="he" lang="he">פ</td></tr><tr><td class="U">Ρ</td><td class="l">ρ</td><td class="gn" lang="grc">ῥῶ</td><td class="en">rho</td><td class="tr">r</td><td class="he" lang="he">ר</td></tr><tr><td class="U">Σ</td><td class="l">σ ς</td><td class="gn" lang="grc">σίγμα</td><td class="en">sigma</td><td class="tr">s</td><td class="he" lang="he">ש</td></tr><tr><td class="U">Τ</td><td class="l">τ</td><td class="gn" lang="grc">ταῦ</td><td class="en">tau</td><td class="tr">t</td><td class="he" lang="he">ת</td></tr><tr class="vow"><td class="U">Υ</td><td class="l">υ</td><td class="gn" lang="grc">ὖ ψιλόν</td><td class="en">upsilon</td><td class="tr">y</td><td class="he" lang="he">ו</td></tr><tr><td class="U">Φ</td><td class="l">φ</td><td class="gn" lang="grc">φῖ</td><td class="en">phi</td><td class="tr">ph</td><td class="he" lang="he">–</td></tr><tr><td class="U">Χ</td><td class="l">χ</td><td class="gn" lang="grc">χῖ</td><td class="en">chi</td><td class="tr">ch</td><td class="he" lang="he">–</td></tr><tr><td class="U">Ψ</td><td class="l">ψ</td><td class="gn" lang="grc">ψῖ</td><td class="en">psi</td><td class="tr">ps</td><td class="he" lang="he">–</td></tr><tr class="vow"><td class="U">Ω</td><td class="l">ω</td><td class="gn" lang="grc">ὦ μέγα</td><td class="en">omega</td><td class="tr">ō</td><td class="he" lang="he">–</td></tr></tbody></table></div>
+    <div class="cap"><b>red</b> = vowels · last column: Hebrew/Phoenician ancestor</div>
+  </div></div>
+</div>
